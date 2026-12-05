@@ -1,5 +1,12 @@
 # Knowledge Wars ⚔️
 
+## Скачать игру
+
+- [Скачать для Windows (.exe)](https://github.com/marianna-cell/knowledge-wars-game/releases/download/v1.1.2/Knowledge-Wars-Windows.exe)
+- [Скачать для Android 8.0+ (.apk)](https://github.com/marianna-cell/knowledge-wars-game/releases/download/v1.1.2/Knowledge-Wars-Android.apk)
+
+[Все файлы релиза v1.1.2](https://github.com/marianna-cell/knowledge-wars-game/releases/tag/v1.1.2)
+
 Геймифицированный трекер учёбы: проходишь карточки — «захватываешь» клетки на карте знаний.
 Чем больше правильных ответов, тем больше клеток твоего цвета.
 
