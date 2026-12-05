@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Knowledge Wars — захвати знания</title>
+  <meta name="description" content="Геймифицированный трекер учёбы: проходи карточки, отвечай верно и забирай клетки на карте знаний.">
+  <meta name="theme-color" content="#05070f">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/landing.css">
+  <link rel="stylesheet" href="/styles/install.css">
+  <script type="module" src="/scripts/install.js"></script>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Шапка -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/landing.html" aria-label="Knowledge Wars — на главную">
+        <i class="dot" aria-hidden="true"></i>
+        Knowledge&nbsp;<span class="accent">Wars</span>
+      </a>
+      <nav class="header-actions" aria-label="Быстрый вход">
+        <a class="btn btn-ghost header-link" href="#how">Как играть</a>
+        <a class="btn btn-primary header-cta" href="/index.html">Войти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Герой -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow"><i></i> MVP · 6 предметов · 150 тем</p>
+        <h1 class="hero-title">Захвати <span class="accent">знания</span></h1>
+        <p class="hero-sub">
+          
+          Проходи карточки, отвечай верно и забирай клетки на карте.
+          80% правильных &mdash; клетка твоя
+        </p>
+        <div class="subject-picker" role="group" aria-label="Выберите предмет">
+          <p class="picker-label">Выбери предмет</p>
+          <div class="picker-buttons">
+            <button class="subject-btn is-active" type="button" data-subject="math">Математика</button>
+            <button class="subject-btn" type="button" data-subject="russian">Русский</button>
+            <button class="subject-btn" type="button" data-subject="physics">Физика</button>
+            <button class="subject-btn" type="button" data-subject="english">Английский</button>
+            <button class="subject-btn" type="button" data-subject="ege_math">ЕГЭ Математика</button>
+            <button class="subject-btn" type="button" data-subject="python">Python</button>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <div class="landing-buttons" id="landing-buttons">
+            <!-- Кнопки заполнятся JS -->
+          </div>
+          <p class="hero-note" id="start-note">Математика · 25 тем · 10 вопросов в каждой</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как это работает -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <h2 id="how-title" class="section-title">Как это работает</h2>
+        <div class="grid-4">
+          <article class="card step">
+            <span class="step-num">1</span>
+            <h3>Выбери предмет</h3>
+            <p>Математика, русский, физика, английский, ЕГЭ или Python &mdash; у каждого своя карта 5&times;5</p>
+          </article>
+          <article class="card step">
+            <span class="step-num">2</span>
+            <h3>Изучи урок</h3>
+            <p>Перед квизом прочитай краткую теорию по теме&nbsp;</p>
+          </article>
+          <article class="card step">
+            <span class="step-num">3</span>
+            <h3>Реши 10 задач</h3>
+            <p>10 карточек с вариантами ответов. Нужно 8 правильных &mdash; это 80%</p>
+          </article>
+          <article class="card step">
+            <span class="step-num">4</span>
+            <h3>Захвати клетку</h3>
+            <p>Клетка становится твоей. Захвати всю карту 5&times;5</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Что внутри -->
+    <section class="section" aria-labelledby="what-title">
+      <div class="container">
+        <h2 id="what-title" class="section-title">Что внутри</h2>
+        <div class="grid-4">
+          <article class="card feature">
+            <span class="feature-icon" aria-hidden="true">📚</span>
+            <h3>Уроки</h3>
+            <p>Краткая теория перед каждой темой</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon" aria-hidden="true">🗺️</span>
+            <h3>Карты</h3>
+            <p>6 предметов &times; 25 тем = 150 клеток для захвата. У каждого свой прогресс</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon" aria-hidden="true">🏆</span>
+            <h3>Рейтинг</h3>
+            <p>Лидерборд, streak, очки за захват. Соревнуйся с друзьями</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon" aria-hidden="true">⚙️</span>
+            <h3>Настройки</h3>
+            <p>Тёмная/светлая тема, профиль, смена пароля. Прогресс сохраняется в аккаунте</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <h2 id="why-title" class="section-title">Почему это работает</h2>
+        <div class="grid-3">
+          <article class="card feature">
+            <span class="feature-icon" aria-hidden="true">⚡</span>
+            <h3>Азарт</h3>
+            <p>Соревнуйся с друзьями и захватывай клетки быстрее.</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon" aria-hidden="true">🧠</span>
+            <h3>Обучение</h3>
+            <p>Не просто тест: объяснения ошибок и теория перед каждым квизом.</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon" aria-hidden="true">🏆</span>
+            <h3>Соревнование</h3>
+            <p>Лидерборд, streak и рейтинг. Стань лучшим в школе.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Финальный призыв -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta">
+          <h2>Готов захватить знания?</h2>
+          <p class="cta-sub">6 предметов, 150 тем, 1500 вопросов и карты, которые нужно забрать.</p>
+          <button class="btn btn-primary btn-lg" id="cta-guest-btn">Пробная игра →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Knowledge Wars</p>
+      <button type="button" class="btn btn-ghost" data-install>Установить приложение</button>
+    </div>
+  </footer>
+
+
+  <script>
+    // Выбор предмета на лендинге + кнопки: Пробная игра / Войти / Регистрация
+    (function () {
+      var LABELS = {
+        math: 'Математика',
+        russian: 'Русский',
+        physics: 'Физика',
+        english: 'Английский',
+        ege_math: 'ЕГЭ Математика',
+        python: 'Python'
+      };
+      // Безопасное хранилище: localStorage может быть заблокирован.
+      var mem = {};
+      function lsGet(k) {
+        try { var v = localStorage.getItem(k); if (v !== null) return v; } catch (e) {}
+        try { var s = sessionStorage.getItem(k); if (s !== null) return s; } catch (e) {}
+        return mem[k] === undefined ? null : mem[k];
+      }
+      function lsSet(k, v) {
+        mem[k] = v;
+        try { localStorage.setItem(k, v); return; } catch (e) {}
+        try { sessionStorage.setItem(k, v); } catch (e) {}
+      }
+      function lsDel(k) {
+        delete mem[k];
+        try { localStorage.removeItem(k); } catch (e) {}
+        try { sessionStorage.removeItem(k); } catch (e) {}
+      }
+
+      var buttons = document.querySelectorAll('.subject-btn');
+      var note = document.getElementById('start-note');
+      var landingButtons = document.getElementById('landing-buttons');
+      var ctaGuestBtn = document.getElementById('cta-guest-btn');
+
+      function select(subject) {
+        lsSet('kw:subject', subject);
+        buttons.forEach(function (b) {
+          b.classList.toggle('is-active', b.dataset.subject === subject);
+          b.setAttribute('aria-pressed', String(b.dataset.subject === subject));
+        });
+        if (note) note.textContent = LABELS[subject] + ' · 25 тем · 10 вопросов в каждой';
+      }
+
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { select(b.dataset.subject); });
+      });
+
+      var saved = null;
+      saved = lsGet('kw:subject');
+      select(LABELS[saved] ? saved : 'math');
+
+      function isLoggedIn() {
+        try {
+          var state = JSON.parse(lsGet('knowledge-wars:v1') || '{}');
+          return !!(state && state.user);
+        } catch (e) { return false; }
+      }
+
+      function makeBtn(text, cls, onClick) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'btn btn-lg ' + cls;
+        b.textContent = text;
+        b.addEventListener('click', onClick);
+        return b;
+      }
+
+      function startGuest() { window.location.href = '/index.html?guest=1'; }
+      function goLogin() {
+        lsSet('kw:loginMode', 'login');
+        window.location.href = '/index.html';
+      }
+      function goRegister() {
+        lsSet('kw:loginMode', 'register');
+        window.location.href = '/index.html';
+      }
+      function goContinue() { window.location.href = '/index.html'; }
+
+      function renderLandingButtons() {
+        if (!landingButtons) return;
+        landingButtons.innerHTML = '';
+        var loggedIn = isLoggedIn();
+
+        if (loggedIn) {
+          landingButtons.appendChild(makeBtn('Продолжить игру →', 'btn-primary', goContinue));
+          if (ctaGuestBtn) {
+            ctaGuestBtn.textContent = 'Продолжить игру →';
+            ctaGuestBtn.onclick = goContinue;
+          }
+        } else {
+          landingButtons.appendChild(makeBtn('Пробная игра', 'btn-primary', startGuest));
+          landingButtons.appendChild(makeBtn('Войти', '', goLogin));
+          landingButtons.appendChild(makeBtn('Регистрация', 'btn-ghost', goRegister));
+          if (ctaGuestBtn) {
+            ctaGuestBtn.textContent = 'Пробная игра →';
+            ctaGuestBtn.onclick = startGuest;
+          }
+        }
+      }
+
+      renderLandingButtons();
+    })();
+  </script>
+</body>
+</html>
